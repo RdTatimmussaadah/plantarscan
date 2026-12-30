@@ -1,0 +1,31 @@
+# # RAHASIA / lokal: jangan di-commit
+# web/firebase-config.js
+# backend/.env
+# *serviceAccount*.json
+# *-firebase-adminsdk-*.json
+# __pycache__/
+.venv/
+# node_modules/
+# salinan web untuk demo lokal (berisi firebase-config.js)
+web_lokal/
+web_lokal/firebase-config.js
+
+# semua .env di mana pun, kecuali contohnya
+.env
+.env.*
+!.env.example
+
+# cache dan log Firebase CLI
+.firebase/
+firebase-debug.log
+*.log
+
+# sertifikat dan kunci
+*.pem
+*.key
+
+# data subjek (nama, usia, dll.), jangan sampai ikut
+dataset_*.csv
+*.xlsx
+
+*.bat

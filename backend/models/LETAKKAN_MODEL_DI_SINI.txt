@@ -1,0 +1,4 @@
+Letakkan di folder ini dua file dari Colab:
+- model_numerik_final.joblib
+- model_heatmap_final.pt
+Lalu jalankan ulang server. (File model tidak dimasukkan ke GitHub/zip.)

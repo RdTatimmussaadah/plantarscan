@@ -1,0 +1,4 @@
+{
+  "hosting": { "public": "web", "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "dev/**", "firebase-config.example.js"] },
+  "database": { "rules": "database.rules.json" }
+}
